@@ -1,7 +1,5 @@
 # GRAIVI
 
-A solo-built crypto trading dashboard that gamifies trading, built by [Vinnie Vivace](https://x.com/vinnievivace) with Grok Build and Grok Bot.
-
 **This repo is GRAIVI's public showcase, not its source.** The code lives on Cursor Origin, which is part of the Grok Build toolchain.
 
 ## What it is
