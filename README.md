@@ -21,7 +21,31 @@ Copy trading watches wallets attached from a portfolio account, on Ethereum, Rob
 
 ### AI Signal system
 
-The AI Trader is paper only: it does not place live orders. A paper fill happens only when one of four chart-signal families fires and that family's switch is on: support and resistance zones, moves, reversals, and custom. A signal that may fill is plotted, then dispatched, then the paper book is filled. Each fill writes a swap into the AI book before the AI BUY or AI SELL card appears. Size is a configured share of the AI book's stablecoin on a buy, or of its token balance on a sell. Favourites can be included or left out on the AI Trades tab. Notices posted into the app do not fill, and GRAIVI does not choose a buy or a sell or run a second trader.
+The AI Trader is paper only: it does not place live orders. It is driven by four chart-signal systems: support and resistance zones (Z), moves (M), reversals (R), and custom (C). Each has a switch in Settings (Zones, Moves, Reversals, and Custom). A system fills only while its switch is on.
+
+![Token chart: AI Trader buy and sell markers, support and resistance lines, and the Z, M, R, C signal toggles](images/signals.png)
+
+*Token chart: AI Trader buy and sell markers, support and resistance lines, and the Z, M, R, C signal toggles.*
+
+#### Support and resistance zones (Z)
+
+This system finds support and resistance as bands on the chart, each drawn as a ribbon around a centre. It builds those zones from recent swing points, keeps a limited number on each side of the price, and scores them by how often and how recently they have been touched. A zone can fire a buy or a sell in four ways: a sell when support breaks down, a buy when support is reclaimed, a sell at the centre of resistance, or a buy when price breaks out through resistance. A breakout can be dropped if price closes back inside the band. Zones are also painted on the watchlist, and they are measured for favourites, the open chart, and held tokens that are not tiny.
+
+#### Moves (M)
+
+Moves can be previewed on the token chart and turned on or off in Settings. When a move signal fires and its switch is on, it can fill a paper trade the same way as the other systems.
+
+#### Reversals (R)
+
+Reversals look for a turn in the price: a V on the chart, from a pivot out to an extreme and then to the point it fires. That V is what gets drawn, not a shaded time window. The bounce is the first leg of that V, adjusted by a setting. When a reversal fires and its switch is on, it can fill a paper trade.
+
+#### Custom (C)
+
+Custom can be previewed on the token chart and turned on or off in Settings. When a custom signal fires and its switch is on, it can fill a paper trade the same way as the other systems.
+
+#### From a signal to a paper trade
+
+A fire that may fill is plotted, then dispatched, then the paper book is filled. Each fill writes a swap into the AI book before the AI BUY or AI SELL card appears; if that write fails, the card is not shown. Size is a configured share of the AI book's stablecoin on a buy, or of its token balance on a sell. Notices posted into the app do not fill, and GRAIVI does not choose a buy or a sell or run a second trader.
 
 ## Screenshots
 
